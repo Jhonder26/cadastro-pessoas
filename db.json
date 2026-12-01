@@ -1,0 +1,22 @@
+{
+  "pessoas": [
+    {
+      "id": 1,
+      "nome": "Ana Souza",
+      "idade": 28,
+      "cpf": "123.456.789-00"
+    },
+    {
+      "nome": "Bruno Lima Santos",
+      "idade": 36,
+      "cpf": "987.654.321-00",
+      "id": 2
+    },
+    {
+      "nome": "Yonder Mendoza",
+      "idade": 27,
+      "cpf": "0405679068",
+      "id": 4
+    }
+  ]
+}
